@@ -1,0 +1,10 @@
+/* Class Selector */
+      .my-detail {
+        color: darkgreen;
+        font-weight: bold;
+      }
+
+      /* ID Selector */
+      #my-card {
+        background-color: lightcyan;
+      }
